@@ -21,9 +21,7 @@
       "year": "2026"
     }
   },
-  "errors": {
-    "Q": "RuntimeError: Q: market-data fetch failed after 3 attempts: Q: only 280 rows, need 400"
-  },
+  "errors": {},
   "eulerpool": {
     "checked": 0,
     "mode": "verification_only",
@@ -35,203 +33,203 @@
   "execution_model": "signal_at_close_execute_next_session_open",
   "forecasts": [
     {
-      "annualized_volatility": 0.8437618468979841,
-      "current_close": 130.8699951171875,
-      "expected_return": 0.39488539642771525,
-      "predicted_close": 182.54864501953125,
+      "annualized_volatility": 0.8419705289430656,
+      "current_close": 129.86000061035156,
+      "expected_return": 0.45129037583551157,
+      "predicted_close": 188.46456909179688,
       "symbol": "NVDA"
     },
     {
-      "annualized_volatility": 0.48147719442752274,
-      "current_close": 563.6900024414062,
-      "expected_return": 0.13049075756291195,
-      "predicted_close": 637.246337890625,
-      "symbol": "CAT"
+      "annualized_volatility": 0.8720871390950112,
+      "current_close": 221.44000244140625,
+      "expected_return": 0.18257915427831795,
+      "predicted_close": 261.8703308105469,
+      "symbol": "TER"
     },
     {
-      "annualized_volatility": 0.3226027411034344,
-      "current_close": 167.2899932861328,
-      "expected_return": 0.06819663799490616,
-      "predicted_close": 178.6986083984375,
-      "symbol": "MS"
-    },
-    {
-      "annualized_volatility": 0.419914712735009,
-      "current_close": 287.75,
-      "expected_return": 0.06236955127334931,
-      "predicted_close": 305.69683837890625,
+      "annualized_volatility": 0.41405084395841346,
+      "current_close": 284.54998779296875,
+      "expected_return": 0.12305089137500591,
+      "predicted_close": 319.5641174316406,
       "symbol": "GOOGL"
     },
     {
-      "annualized_volatility": 0.19251392816244473,
-      "current_close": 127.58999633789062,
-      "expected_return": 0.03490494440270675,
-      "predicted_close": 132.04351806640625,
-      "symbol": "PLD"
+      "annualized_volatility": 0.4755119540844874,
+      "current_close": 563.4000244140625,
+      "expected_return": 0.11424287917791265,
+      "predicted_close": 627.7644653320312,
+      "symbol": "CAT"
     },
     {
-      "annualized_volatility": 0.32328620490780346,
-      "current_close": 644.1599731445312,
-      "expected_return": 0.01577755443784512,
-      "predicted_close": 654.3232421875,
+      "annualized_volatility": 0.3236616738858665,
+      "current_close": 649.72998046875,
+      "expected_return": 0.028281542738231913,
+      "predicted_close": 668.1053466796875,
       "symbol": "QQQ"
     },
     {
-      "annualized_volatility": 0.21029965511956228,
-      "current_close": 271.44000244140625,
-      "expected_return": -0.0010740289611184117,
-      "predicted_close": 271.1484680175781,
-      "symbol": "IWM"
+      "annualized_volatility": 0.19262348960375453,
+      "current_close": 128.0800018310547,
+      "expected_return": 0.025417653946919083,
+      "predicted_close": 131.3354949951172,
+      "symbol": "PLD"
     },
     {
-      "annualized_volatility": 0.35672824669108,
-      "current_close": 358.6000061035156,
-      "expected_return": -0.002391621537784605,
-      "predicted_close": 357.74237060546875,
+      "annualized_volatility": 0.3551367028426499,
+      "current_close": 361.5799865722656,
+      "expected_return": 0.022071101959082018,
+      "predicted_close": 369.5604553222656,
       "symbol": "UNH"
     },
     {
-      "annualized_volatility": 0.255223427062777,
-      "current_close": 284.07000732421875,
-      "expected_return": -0.003377055104816007,
-      "predicted_close": 283.1106872558594,
-      "symbol": "MCD"
+      "annualized_volatility": 0.2103051949098068,
+      "current_close": 270.489990234375,
+      "expected_return": 0.0009453465796933624,
+      "predicted_close": 270.7456970214844,
+      "symbol": "IWM"
     },
     {
-      "annualized_volatility": 0.48435893782410105,
-      "current_close": 650.5999755859375,
-      "expected_return": -0.003585745204011892,
-      "predicted_close": 648.26708984375,
-      "symbol": "META"
-    },
-    {
-      "annualized_volatility": 0.20436760924551553,
-      "current_close": 721.1400146484375,
-      "expected_return": -0.011456723642629285,
-      "predicted_close": 712.8781127929688,
+      "annualized_volatility": 0.20451168341631712,
+      "current_close": 724.3599853515625,
+      "expected_return": -0.010764907800983381,
+      "predicted_close": 716.5623168945312,
       "symbol": "SPY"
     },
     {
-      "annualized_volatility": 0.21136116395604068,
-      "current_close": 87.02999877929688,
-      "expected_return": -0.012653942300982601,
-      "predicted_close": 85.92872619628906,
+      "annualized_volatility": 0.21446125818027345,
+      "current_close": 85.38999938964844,
+      "expected_return": -0.01372728135338075,
+      "predicted_close": 84.21782684326172,
       "symbol": "NEE"
     },
     {
-      "annualized_volatility": 0.3574323160595307,
-      "current_close": 255.25999450683594,
-      "expected_return": -0.029421499637838355,
-      "predicted_close": 247.74986267089844,
-      "symbol": "AMZN"
-    },
-    {
-      "annualized_volatility": 0.16712532759823587,
-      "current_close": 522.1599731445312,
-      "expected_return": -0.032491789370722834,
-      "predicted_close": 505.1940612792969,
-      "symbol": "LIN"
-    },
-    {
-      "annualized_volatility": 0.6616279587232393,
-      "current_close": 107.22000122070312,
-      "expected_return": -0.046708871928354045,
-      "predicted_close": 102.21187591552734,
-      "symbol": "AKAM"
-    },
-    {
-      "annualized_volatility": 0.29645776600850643,
-      "current_close": 352.20001220703125,
-      "expected_return": -0.04826256900464354,
-      "predicted_close": 335.2019348144531,
-      "symbol": "HD"
-    },
-    {
-      "annualized_volatility": 0.32712199663393177,
-      "current_close": 332.6099853515625,
-      "expected_return": -0.05457179232815157,
-      "predicted_close": 314.4588623046875,
+      "annualized_volatility": 0.3247595637291879,
+      "current_close": 334.7099914550781,
+      "expected_return": -0.015284865839267137,
+      "predicted_close": 329.593994140625,
       "symbol": "GE"
     },
     {
-      "annualized_volatility": 0.3157270023636483,
-      "current_close": 360.260009765625,
-      "expected_return": -0.05573468869123255,
-      "predicted_close": 340.1810302734375,
-      "symbol": "SHW"
+      "annualized_volatility": 0.357940044712125,
+      "current_close": 259.42999267578125,
+      "expected_return": -0.027246964534298423,
+      "predicted_close": 252.36131286621094,
+      "symbol": "AMZN"
     },
     {
-      "annualized_volatility": 0.23489907307909388,
-      "current_close": 125.72000122070312,
-      "expected_return": -0.06110275942307897,
-      "predicted_close": 118.03816223144531,
-      "symbol": "WMT"
+      "annualized_volatility": 0.2527875277198458,
+      "current_close": 283.3500061035156,
+      "expected_return": -0.03158792751130257,
+      "predicted_close": 274.3995666503906,
+      "symbol": "MCD"
     },
     {
-      "annualized_volatility": 0.16793743600512623,
-      "current_close": 132.08999633789062,
-      "expected_return": -0.07302518872774111,
-      "predicted_close": 122.44409942626953,
+      "annualized_volatility": 0.16825191258331348,
+      "current_close": 517.4000244140625,
+      "expected_return": -0.03694119037659416,
+      "predicted_close": 498.2866516113281,
+      "symbol": "LIN"
+    },
+    {
+      "annualized_volatility": 0.4822035232689056,
+      "current_close": 660.6199951171875,
+      "expected_return": -0.038328936459022245,
+      "predicted_close": 635.2991333007812,
+      "symbol": "META"
+    },
+    {
+      "annualized_volatility": 0.29752908718498583,
+      "current_close": 348.42999267578125,
+      "expected_return": -0.04719823875129037,
+      "predicted_close": 331.9847106933594,
+      "symbol": "HD"
+    },
+    {
+      "annualized_volatility": 0.16959807965635196,
+      "current_close": 130.6699981689453,
+      "expected_return": -0.06044019627751873,
+      "predicted_close": 122.77227783203125,
       "symbol": "DUK"
     },
     {
-      "annualized_volatility": 0.9369434090000401,
-      "current_close": 428.69000244140625,
-      "expected_return": -0.10323062473010858,
-      "predicted_close": 384.4360656738281,
+      "annualized_volatility": 0.9338084711765947,
+      "current_close": 418.9599914550781,
+      "expected_return": -0.06260568813111955,
+      "predicted_close": 392.730712890625,
       "symbol": "AMD"
     },
     {
-      "annualized_volatility": 0.2618096353282135,
-      "current_close": 162.14999389648438,
-      "expected_return": -0.10574872899881449,
-      "predicted_close": 145.00283813476562,
+      "annualized_volatility": 0.23278523122652445,
+      "current_close": 126.30999755859375,
+      "expected_return": -0.06642798155850094,
+      "predicted_close": 117.91947937011719,
+      "symbol": "WMT"
+    },
+    {
+      "annualized_volatility": 0.2941333097858617,
+      "current_close": 49.029998779296875,
+      "expected_return": -0.07108812627791972,
+      "predicted_close": 45.54454803466797,
+      "symbol": "VZ"
+    },
+    {
+      "annualized_volatility": 0.3177060603197196,
+      "current_close": 354.7300109863281,
+      "expected_return": -0.07947672502426706,
+      "predicted_close": 326.5372314453125,
+      "symbol": "SHW"
+    },
+    {
+      "annualized_volatility": 0.2616834679682092,
+      "current_close": 162.74000549316406,
+      "expected_return": -0.10869453722430877,
+      "predicted_close": 145.05105590820312,
       "symbol": "XOM"
     },
     {
-      "annualized_volatility": 0.24194187331948877,
-      "current_close": 212.02000427246094,
-      "expected_return": -0.14554467765718793,
-      "predicted_close": 181.16162109375,
-      "symbol": "CVX"
-    },
-    {
-      "annualized_volatility": 0.19147619528117596,
-      "current_close": 1096.72998046875,
-      "expected_return": -0.15010492617658233,
-      "predicted_close": 932.1054077148438,
-      "symbol": "COST"
-    },
-    {
-      "annualized_volatility": 0.15765322208914703,
-      "current_close": 576.280029296875,
-      "expected_return": -0.15044638866517857,
-      "predicted_close": 489.5807800292969,
+      "annualized_volatility": 0.15699617200129729,
+      "current_close": 577.3699951171875,
+      "expected_return": -0.14247174572366994,
+      "predicted_close": 495.111083984375,
       "symbol": "BRK-B"
     },
     {
-      "annualized_volatility": 0.2776942977797764,
-      "current_close": 1080.0999755859375,
-      "expected_return": -0.1969518247766009,
-      "predicted_close": 867.372314453125,
-      "symbol": "MCK"
+      "annualized_volatility": 0.19187470499767129,
+      "current_close": 1085.8599853515625,
+      "expected_return": -0.1615899403790626,
+      "predicted_close": 910.3959350585938,
+      "symbol": "COST"
     },
     {
-      "annualized_volatility": 0.22638888299106522,
-      "current_close": 433.55999755859375,
-      "expected_return": -0.22580706240223936,
-      "predicted_close": 335.6590881347656,
+      "annualized_volatility": 0.24125392250285568,
+      "current_close": 212.4499969482422,
+      "expected_return": -0.2234780946774657,
+      "predicted_close": 164.97207641601562,
+      "symbol": "CVX"
+    },
+    {
+      "annualized_volatility": 0.22575810755114445,
+      "current_close": 437.4700012207031,
+      "expected_return": -0.23140439945065983,
+      "predicted_close": 336.2375183105469,
       "symbol": "V"
     },
     {
-      "annualized_volatility": 0.30269869351937734,
-      "current_close": 1428.5400390625,
-      "expected_return": -0.2818953053167672,
-      "predicted_close": 1025.84130859375,
+      "annualized_volatility": 0.27560916122348483,
+      "current_close": 171.72000122070312,
+      "expected_return": -0.23184713273920143,
+      "predicted_close": 131.90721130371094,
+      "symbol": "GILD"
+    },
+    {
+      "annualized_volatility": 0.3012341948483982,
+      "current_close": 1424.0999755859375,
+      "expected_return": -0.28240149964508665,
+      "predicted_close": 1021.9320068359375,
       "symbol": "LLY"
     }
   ],
-  "generated_at": "2026-12-08T08:16:24.740433+00:00",
+  "generated_at": "2026-12-09T07:46:02.666249+00:00",
   "learning": {
     "awaiting_horizon": 0,
     "completed_total": 41,
@@ -240,10 +238,10 @@
     "policy": "rank_only_after_five_completed_sessions",
     "sector_rank_multipliers": {}
   },
-  "market_session": "2026-12-07",
+  "market_session": "2026-12-08",
   "metrics": {
-    "annualized_volatility": 0.12591453136201936,
-    "benchmark_return": -0.08694088475094597,
+    "annualized_volatility": 0.1243312734373521,
+    "benchmark_return": -0.0828639738299003,
     "benchmark_symbol": "SPY",
     "cumulative_costs": {
       "cat_fees": 0.4300000000000002,
@@ -254,15 +252,15 @@
       "tax_estimate": 0.0,
       "taxes_withheld": 0.0
     },
-    "current_nav": 9942.327254076887,
-    "excess_return": 0.08117361015863467,
-    "gross_exposure": 987.2539300675128,
-    "gross_exposure_ratio": 0.09929807225593845,
+    "current_nav": 9939.824969370775,
+    "excess_return": 0.07684647076697781,
+    "gross_exposure": 984.7516453614006,
+    "gross_exposure_ratio": 0.09907132654708495,
     "gross_traded": 84654.55232523264,
     "initial_cash": 10000.0,
     "max_drawdown": -0.050844534392777585,
-    "observation_count": 41,
-    "sharpe_ratio": -0.18274215947167982,
+    "observation_count": 42,
+    "sharpe_ratio": -0.1929971991787816,
     "tax_estimate": {
       "estimated_tax_usd": null,
       "note": "Tax due is not calculated. US profile requires taxpayer-specific rules; Brazil profile requires complete tax lots and event-date BRL FX. Dividend withholding is not modeled.",
@@ -273,17 +271,17 @@
       "tax_reference_rate": null,
       "year": "2026"
     },
-    "total_return": -0.0057672745923113,
+    "total_return": -0.00601750306292248,
     "trade_count": 54,
     "turnover_on_initial_capital": 8.465455232523263
   },
   "mode": "paper",
   "model": "NeoQuasar/Kronos-base",
   "model_revision": "2b554741eca47781b64468546e77fef3e85130e6",
-  "nav": 9942.327254076887,
+  "nav": 9939.824969370775,
   "pending_execution": {
     "expected_execution": "next_market_session_open",
-    "signal_date": "2026-12-07",
+    "signal_date": "2026-12-08",
     "target_count": 0
   },
   "positions": {
@@ -303,57 +301,57 @@
   "tokenizer_revision": "0e0117387f39004a9016484a186a908917e22426",
   "trades": [],
   "universe": {
-    "available": 68,
+    "available": 69,
     "configured": 49,
     "discovery": {
       "candidate_pool_size": 506,
       "constituents": 503,
       "discovered_today": [
-        "AKAM",
-        "TYL",
-        "WTW",
-        "ATO",
-        "MCK",
-        "CCL",
-        "SOLV",
-        "Q",
-        "IRM",
-        "EIX",
-        "FICO",
-        "MS",
-        "CLX",
-        "SRE",
-        "ITW",
-        "ED",
-        "DOV",
-        "CSX",
-        "HSIC",
-        "GEHC"
+        "PCG",
+        "A",
+        "NUE",
+        "VZ",
+        "RF",
+        "COO",
+        "GPC",
+        "SLB",
+        "VST",
+        "FOX",
+        "P",
+        "CF",
+        "KEY",
+        "VMC",
+        "CAH",
+        "GILD",
+        "TER",
+        "LOW",
+        "XYL",
+        "CRH"
       ],
       "monitored_today": 69,
       "source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "status": "fresh"
     },
     "exploration_forecasts": [
-      "MS",
-      "MCK",
-      "AKAM"
+      "GILD",
+      "VZ",
+      "TER"
     ],
     "model_capacity": 28,
     "model_forecasts_completed": 28,
     "screened_for_model": [
       "SPY",
       "MCD",
-      "MS",
-      "MCK",
-      "AKAM",
+      "GILD",
+      "VZ",
+      "TER",
       "NVDA",
       "QQQ",
       "AMZN",
       "GOOGL",
       "LLY",
-      "WMT",
       "BRK-B",
+      "WMT",
       "XOM",
       "CAT",
       "LIN",
@@ -362,8 +360,8 @@
       "AMD",
       "META",
       "IWM",
-      "V",
       "COST",
+      "V",
       "UNH",
       "CVX",
       "HD",
@@ -372,47 +370,47 @@
       "DUK"
     ],
     "screened_out": [
+      "A",
       "AAPL",
       "ABBV",
       "ADBE",
       "AMT",
-      "ATO",
       "AVGO",
       "BAC",
-      "CCL",
-      "CLX",
+      "CAH",
+      "CF",
+      "COO",
       "COP",
+      "CRH",
       "CRM",
-      "CSX",
       "DE",
       "DIS",
-      "DOV",
-      "ED",
-      "EIX",
-      "FICO",
-      "GEHC",
+      "FOX",
+      "GPC",
       "GS",
-      "HSIC",
-      "IRM",
-      "ITW",
       "JNJ",
       "JPM",
+      "KEY",
       "KO",
+      "LOW",
       "MA",
       "MRK",
       "MSFT",
       "NFLX",
+      "NUE",
       "ORCL",
+      "P",
+      "PCG",
       "PEP",
       "PG",
-      "Q",
-      "SOLV",
-      "SRE",
+      "RF",
+      "SLB",
       "T",
       "TXN",
-      "TYL",
       "UNP",
-      "WTW"
+      "VMC",
+      "VST",
+      "XYL"
     ]
   },
   "warnings": []
