@@ -493,7 +493,7 @@
       "symbol": "MCD"
     }
   ],
-  "last_evaluation_date": "2026-12-28",
+  "last_evaluation_date": "2026-12-29",
   "pending": [
     {
       "expected_return": 0.11660182980725375,
@@ -507,6 +507,20 @@
       "id": "2026-12-28:TSLA",
       "sector": "discretionary",
       "signal_date": "2026-12-28",
+      "symbol": "TSLA"
+    },
+    {
+      "expected_return": 0.050224177923876345,
+      "id": "2026-12-29:TMUS",
+      "sector": "communication",
+      "signal_date": "2026-12-29",
+      "symbol": "TMUS"
+    },
+    {
+      "expected_return": 0.0516836293489773,
+      "id": "2026-12-29:TSLA",
+      "sector": "discretionary",
+      "signal_date": "2026-12-29",
       "symbol": "TSLA"
     }
   ],
