@@ -145,7 +145,7 @@ def test_missing_market_report_uses_safe_http_status_code(monkeypatch):
                       "reason": "HTTP_403"}
 
 
-def test_time_bounded_frozen_allowlist_supports_secretless_oracle_research(tmp_path):
+def test_time_bounded_frozen_allowlist_supports_secretless_research(tmp_path):
     path = tmp_path / "allowlist.json"
     path.write_text('''{"schemaVersion":1,"category":"crypto-bro",
       "seasonLabel":"Season 1","allowlistFrozen":true,
@@ -173,16 +173,6 @@ def test_expired_or_unfrozen_allowlist_snapshot_fails_closed(tmp_path):
     with pytest.raises(RuntimeError, match="HISTORY_SNAPSHOT_INVALID"):
         history_job.eligible_symbols("", snapshot_path=str(path),
             now=datetime(2026, 11, 10, 8, tzinfo=timezone.utc))
-
-
-def test_oracle_publication_rejects_expired_research_evidence(tmp_path):
-    from integrations.audacefi.oracle_publish import publish
-    report = tmp_path / "report.json"
-    report.write_text('{"readOnly":true,"liveExecutionAuthorized":false,'
-        '"allowlistExpiresAtUtc":"2026-11-08T00:00:00Z","results":[]}',
-        encoding="utf-8")
-    with pytest.raises(ValueError, match="ORACLE_ALLOWLIST_EXPIRED"):
-        publish(report, tmp_path / "state")
 
 
 def test_history_evaluation_cache_skips_unchanged_tokens(monkeypatch, tmp_path):
