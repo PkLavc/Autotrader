@@ -88,10 +88,9 @@ strategy. Recovery remains disabled unless its twelve-month holdout is
 profitable net of costs, beats baseline by at least 30 bps, has at least six
 completed trades, and stays within the live daily and five-day drawdown guard
 in both training and holdout. Full-curve drawdown remains visible as a separate
-research metric and is not mislabeled as the per-competition 2% rule. The live runner remains the only order executor; the history job
-and Oracle research are read-only. Backtests do not guarantee live gains.
+research metric and is not mislabeled as the per-competition 2% rule. The live runner remains the only order executor; the history job is read-only. Backtests do not guarantee live gains.
 
-## Historical data, AutoTrader reuse and Oracle VM
+## Historical data and AutoTrader reuse
 
 The [historical training workflow](../../.github/workflows/audacefi-history-training.yml)
 runs weekly and on demand. It downloads twelve **completed** months of public
@@ -155,16 +154,6 @@ training on both SOL (2.02%/2.62%) and ETH (1.84%/2.36%). Full-curve holdout max
 (momentum/recovery). All reported costs use estimated 10 bps fees and 5 bps slippage per swap; they are
 not observed AudaceFi fills. The result is evidence to keep momentum and reject
 recovery, not proof of live profitability.
-
-The [Oracle worker deployment](../../deploy/oracle/README.md) runs the same
-candidate evaluation daily and a Kronos five-day shadow forecast on WBTC, ETH
-and SOL. It records realized forecast errors against five-day momentum without
-signing or placing orders. Its frozen allowlist snapshot expires with Season 1
-and carries no API or wallet secrets. GitHub Actions remains the only trading
-executor. This checkout has no Oracle deployment credential or verified
-research-result bridge, so the live gate is currently sourced from the
-authenticated GitHub historical-training workflow; the Oracle's private report
-does not yet publish decisions into that gate.
 
 ## Safe operation
 
