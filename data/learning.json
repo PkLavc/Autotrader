@@ -493,7 +493,7 @@
       "symbol": "MCD"
     }
   ],
-  "last_evaluation_date": "2026-12-30",
+  "last_evaluation_date": "2026-12-31",
   "pending": [
     {
       "expected_return": 0.11660182980725375,
@@ -529,6 +529,20 @@
       "sector": "communication",
       "signal_date": "2026-12-30",
       "symbol": "TMUS"
+    },
+    {
+      "expected_return": 0.06760026493638516,
+      "id": "2026-12-31:TMUS",
+      "sector": "communication",
+      "signal_date": "2026-12-31",
+      "symbol": "TMUS"
+    },
+    {
+      "expected_return": 0.09520712475898208,
+      "id": "2026-12-31:VST",
+      "sector": "utilities",
+      "signal_date": "2026-12-31",
+      "symbol": "VST"
     }
   ],
   "schema_version": 1
